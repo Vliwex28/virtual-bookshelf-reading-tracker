@@ -1,0 +1,16 @@
+export const defaultBook = {
+  id: "",
+  title: "",
+  authors: [],
+  coverUrl: "",
+  year: null,
+  genres: [],
+  description: "",
+  totalPages: null,
+  status: "want",
+  currentPage: 0,
+  progressHistory: [],
+  notes: [],
+  quotes: [],
+  createdAtISO: "",
+};
